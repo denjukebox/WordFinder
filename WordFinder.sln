@@ -1,0 +1,40 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WordFinder.Business", "WordFinder.Business\WordFinder.Business.csproj", "{BBAF0135-B50E-4104-85C9-3D82703BC851}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WordFinder.Console", "WordFinder.Console\WordFinder.Console.csproj", "{44AB701C-F199-4486-A79C-8B2124D4A203}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WordFinder.Interfaces", "WordFinder.Interfaces\WordFinder.Interfaces.csproj", "{BC018E87-08E2-4193-9488-BB5D7F57B4BA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WordFinder.Models", "WordFinder.Models\WordFinder.Models.csproj", "{D4F56D4E-E176-45C9-B9BF-45C51B931BB9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WordFinder.Business.Tests", "WordFinder.Business.Tests\WordFinder.Business.Tests.csproj", "{7C431E05-3F96-48AE-B3A5-B38F1CED413D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BBAF0135-B50E-4104-85C9-3D82703BC851}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BBAF0135-B50E-4104-85C9-3D82703BC851}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BBAF0135-B50E-4104-85C9-3D82703BC851}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BBAF0135-B50E-4104-85C9-3D82703BC851}.Release|Any CPU.Build.0 = Release|Any CPU
+		{44AB701C-F199-4486-A79C-8B2124D4A203}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{44AB701C-F199-4486-A79C-8B2124D4A203}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{44AB701C-F199-4486-A79C-8B2124D4A203}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{44AB701C-F199-4486-A79C-8B2124D4A203}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BC018E87-08E2-4193-9488-BB5D7F57B4BA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BC018E87-08E2-4193-9488-BB5D7F57B4BA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BC018E87-08E2-4193-9488-BB5D7F57B4BA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BC018E87-08E2-4193-9488-BB5D7F57B4BA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D4F56D4E-E176-45C9-B9BF-45C51B931BB9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D4F56D4E-E176-45C9-B9BF-45C51B931BB9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D4F56D4E-E176-45C9-B9BF-45C51B931BB9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D4F56D4E-E176-45C9-B9BF-45C51B931BB9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7C431E05-3F96-48AE-B3A5-B38F1CED413D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7C431E05-3F96-48AE-B3A5-B38F1CED413D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7C431E05-3F96-48AE-B3A5-B38F1CED413D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7C431E05-3F96-48AE-B3A5-B38F1CED413D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
