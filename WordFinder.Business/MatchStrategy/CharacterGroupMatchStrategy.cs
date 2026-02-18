@@ -24,8 +24,8 @@ public class CharacterGroupMatchStrategy : IGroupMatchStrategy<CharacterMatchGro
             .Items.Where(x => x.Length <= remainingLength)
             .FirstOrDefault(x =>
                 string.Compare(
-                    currentMatch + x.FullText,
-                    toMatch.FullText[..(currentMatch.Length + x.FullText.Length)],
+                    x.FullText,
+                    toMatch.FullText.AsSpan(currentMatch.Length, x.Length).ToString(),
                     StringComparison.OrdinalIgnoreCase
                 ) == 0
             );

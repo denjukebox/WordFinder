@@ -34,7 +34,7 @@ internal static class Program
             "file",
             $"{Environment.CurrentDirectory}/input.txt"
         );
-        // Also try a different weird sorter, ByteCountGroupMatchStrategy
+        // Also try a different weird sorter, ByteGroupMatchStrategy
         var matchStrategy = parameters.GetArgument<string>(
             "strategy",
             nameof(CharacterGroupMatchStrategy)
